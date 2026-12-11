@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +215,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/0011-container-with-most-water/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
