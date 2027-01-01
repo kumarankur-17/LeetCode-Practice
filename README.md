@@ -154,6 +154,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/0069-sqrtx/) | Easy |
+| [0278-first-bad-version](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/0278-first-bad-version/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -393,4 +394,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/kumarankur-17/LeetCode-Practice/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
